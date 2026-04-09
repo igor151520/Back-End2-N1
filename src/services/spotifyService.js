@@ -4,9 +4,6 @@ async function getSpotifyToken() {
   const clientId = process.env.SPOTIFY_CLIENT_ID;
   const clientSecret = process.env.SPOTIFY_CLIENT_SECRET;
 
-  console.log("CLIENT ID carregado?", !!clientId);
-  console.log("CLIENT SECRET carregado?", !!clientSecret);
-
   if (!clientId || !clientSecret) {
     throw new Error("Credenciais do Spotify não configuradas no .env");
   }
